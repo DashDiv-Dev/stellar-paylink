@@ -1,0 +1,13 @@
+{
+  "name": "stellar-paylink",
+  "version": "0.1.0",
+  "description": "SEP-0007 Stellar payment URI builder/parser with StrKey validation — payment links sellers can share anywhere.",
+  "type": "module",
+  "main": "src/paylink.js",
+  "exports": { ".": "./src/paylink.js" },
+  "bin": { "stellar-paylink": "bin/paylink.js" },
+  "scripts": { "test": "node --test", "demo": "node bin/paylink.js demo" },
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "keywords": ["stellar", "sep-0007", "payment-link", "qr", "strkey"]
+}
